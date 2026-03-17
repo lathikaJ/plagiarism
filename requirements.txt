@@ -1,0 +1,29 @@
+# Core Dependencies
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+requests
+
+# Machine Learning & NLP
+sentence-transformers
+torch
+scikit-learn
+nltk
+numpy
+scipy
+PyPDF2
+python-docx
+beautifulsoup4
+python-multipart
+
+# User Interface
+streamlit
+
+# Testing
+pytest
+pytest-asyncio
+httpx
+
+# Development / Utils
+antigravity

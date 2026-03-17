@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@layer base {
+  html { font-family: 'Inter', system-ui, sans-serif; }
+  body { @apply bg-gray-950 text-gray-100; }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-gray-900 border border-gray-700/50 rounded-2xl;
+  }
+  .text-editor {
+    @apply w-full h-64 bg-gray-950 border border-gray-700 rounded-xl p-4 text-sm
+           text-gray-200 resize-none font-mono placeholder-gray-600 focus:outline-none
+           focus:ring-2 focus:ring-blue-500/50 transition-all;
+  }
+  .label-badge {
+    @apply text-xs font-semibold px-2.5 py-1 rounded-full uppercase tracking-wider;
+  }
+}
+
+/* Smooth gauge transition */
+.gauge-progress {
+  transition: stroke-dashoffset 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+  transform-origin: center;
+  transform: rotate(-90deg);
+}
+
+/* Heatmap sentence highlighting */
+.heatmap-none { background: transparent; border-radius: 3px; }
+.heatmap-low  { background: rgba(234, 179, 8, 0.18);  border-radius: 3px; padding: 1px 2px; }
+.heatmap-med  { background: rgba(249, 115, 22, 0.25); border-radius: 3px; padding: 1px 2px; }
+.heatmap-high { background: rgba(239, 68, 68, 0.30);  border-radius: 3px; padding: 1px 2px; }
